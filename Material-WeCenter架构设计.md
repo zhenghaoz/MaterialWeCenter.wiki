@@ -1,1 +1,3 @@
-Welcome to the Material-WeCenter wiki!
+## 工程的文件结构
+Config：配置文件，保存论坛的域名地址等基本信息
+Client：静态方法库，存放封装后的论坛API
