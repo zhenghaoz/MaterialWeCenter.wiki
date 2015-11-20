@@ -1,7 +1,5 @@
 ## 应用架构
-
-
-
+![应用架构](http://7xnxws.com1.z0.glb.clouddn.com/Structure.png)
 ## 文件结构
 &ensp;Config.java：配置文件，保存论坛的域名地址等基本信息 
 
