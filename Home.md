@@ -1,3 +1,7 @@
+## 精弘论坛客户端
+
+![](https://raw.githubusercontent.com/ZhangZhenghao/Material-WeCenter/master/app/src/main/res/mipmap-xxhdpi/ic_launcher.png)
+
 ## 应用截图
 <img src="https://raw.githubusercontent.com/ZhangZhenghao/Material-WeCenter/master/screenshot/Screenshot_2016-01-13-20-53-27.png" width="30%" height="30%">    <img src="https://raw.githubusercontent.com/ZhangZhenghao/Material-WeCenter/master/screenshot/Screenshot_2016-01-13-21-15-18.png" width="30%" height="30%">    <img src="https://raw.githubusercontent.com/ZhangZhenghao/Material-WeCenter/master/screenshot/Screenshot_2016-02-15-11-42-01.png" width="30%" height="30%">
 ## 下载地址
