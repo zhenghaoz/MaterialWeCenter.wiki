@@ -1,4 +1,4 @@
-## 精弘论坛客户端
+## 精弘论坛安卓客户端
 
 ![](https://raw.githubusercontent.com/ZhangZhenghao/Material-WeCenter/master/app/src/main/res/mipmap-xxhdpi/ic_launcher.png)
 
